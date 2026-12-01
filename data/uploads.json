@@ -1,1 +1,1 @@
-[{"id":1796131610690888,"name":"同步测试帖","cat":"帖子","desc":"云端同步验证 点赞评论","img":"","imgs":[],"vids":[],"link":"","shots":[],"author":"测试员","authorEmail":"cloud@test.com","time":"12/01 21:26","likes":0,"comments":[],"likedBy":[],"file":null}]
+[{"id":1796131610690888,"name":"同步测试帖","cat":"帖子","desc":"云端同步验证 点赞评论","img":"","imgs":[],"vids":[],"link":"","shots":[],"author":"测试员","time":"12/01 21:26","likes":1,"comments":[],"likedBy":["cloud@test.com"],"file":null}]
