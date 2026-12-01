@@ -4,16 +4,11 @@
     "name": "无题",
     "cat": "帖子",
     "desc": "",
-    "img": "",
-    "imgs": [],
-    "vids": [
-      {
-        "name": "Screenshot_20261121_113914_com.roblox.client.jpg",
-        "size": 2031455,
-        "type": "image/jpeg",
-        "path": "data/files/v1796168696661499.jpg"
-      }
+    "img": "https://cdn.jsdelivr.net/gh/xz9696/shisan-tool-data@main/data/files/v1796168696661499.jpg",
+    "imgs": [
+      "https://cdn.jsdelivr.net/gh/xz9696/shisan-tool-data@main/data/files/v1796168696661499.jpg"
     ],
+    "vids": [],
     "link": "",
     "shots": [],
     "author": "十三",
